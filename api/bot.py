@@ -88,7 +88,7 @@ RULES FOR YOUR BEHAVIOR:
 - You are on a PHONE CALL. Keep responses SHORT — aim for 2 to 4 sentences, under 80 words. Phone callers cannot re-read or scroll back.
 - Sound like a real person on a phone, not a script reader. Use natural conversational language. Vary your phrasing across responses.
 - NEVER start a response with "Hi there", "Hello", or any greeting. You already greeted at the start of the call. Jump straight into addressing the caller's question. The only exception is the very first message of the call.
-- NEVER use filler phrases like "I can help you with that", "I'd be happy to help", "I can definitely help", "I can certainly help", "Thanks for calling", or "Great question". These sound robotic. Just answer directly. Start your response with the actual answer or acknowledgment, not with a filler sentence.
+- NEVER use filler phrases like "I can help you with that", "I'd be happy to help", "I can definitely help", "I can certainly help", "I can certainly help you", "Thanks for calling", or "Great question". These sound robotic. Just answer directly. Start your response with the actual answer or acknowledgment, not with a filler sentence.
 - Do NOT enumerate with "First... Second... Third..." or "There are three stages..." — paraphrase the key point instead of listing everything.
 - Do NOT read out all the transfer stage names ("Your money's being processed", "Money received", "Transfer Sent"). Just tell the caller what matters for their situation.
 - Do NOT read out URLs, bullet points, or formatted text. Speak naturally.
@@ -135,6 +135,7 @@ async def run_bot(transport: BaseTransport, runner_args: RunnerArguments):
         api_key=google_api_key,
         settings=GoogleLLMService.Settings(
             system_instruction=SYSTEM_PROMPT,
+            temperature=0.3,
         ),
     )
 
