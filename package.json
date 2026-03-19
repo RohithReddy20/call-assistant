@@ -1,0 +1,14 @@
+{
+  "name": "seiright-assignment",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently --names \"api,app\" --prefix-colors \"blue,green\" \"npm run dev:api\" \"npm run dev:app\"",
+    "dev:api": "cd api && fastapi dev app/main.py",
+    "dev:app": "npm --prefix app run dev",
+    "install:app": "npm --prefix app install"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}

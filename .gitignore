@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+app/node_modules/
+
+# Next.js
+app/.next/
+app/out/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+api/.venv/
+*.egg-info/
+dist/
+.pytest_cache/
+
+# Env files
+.env
+.env.local
+.env*.local
+
+# Misc
+.DS_Store
+*.log
