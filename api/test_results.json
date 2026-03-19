@@ -1,0 +1,114 @@
+{
+  "results": [
+    {
+      "test": "pipecat_imports",
+      "status": "pass",
+      "latency_ms": null,
+      "details": "All 17 imports OK",
+      "response": ""
+    },
+    {
+      "test": "deepgram_tts",
+      "status": "pass",
+      "latency_ms": 1044.4,
+      "details": "Generated 58186 bytes of audio",
+      "response": ""
+    },
+    {
+      "test": "deepgram_stt",
+      "status": "pass",
+      "latency_ms": 1740.2,
+      "details": "Transcript: 'hello thank you for calling wise support how can i help you today'",
+      "response": ""
+    },
+    {
+      "test": "gemini_connectivity",
+      "status": "pass",
+      "latency_ms": 2353.0,
+      "details": "Response length: 155 chars",
+      "response": ""
+    },
+    {
+      "test": "gemini_latency",
+      "status": "pass",
+      "latency_ms": 2353.0,
+      "details": "Within voice latency budget",
+      "response": ""
+    },
+    {
+      "test": "faq_check_status",
+      "status": "pass",
+      "latency_ms": 2968.7,
+      "details": "Correct FAQ response",
+      "response": ""
+    },
+    {
+      "test": "faq_when_arrive",
+      "status": "pass",
+      "latency_ms": 2967.8,
+      "details": "Correct FAQ response",
+      "response": ""
+    },
+    {
+      "test": "faq_complete_not_arrived",
+      "status": "pass",
+      "latency_ms": 3764.6,
+      "details": "Correct FAQ response",
+      "response": ""
+    },
+    {
+      "test": "faq_taking_longer",
+      "status": "pass",
+      "latency_ms": 2655.8,
+      "details": "Correct FAQ response",
+      "response": ""
+    },
+    {
+      "test": "faq_proof_of_payment",
+      "status": "pass",
+      "latency_ms": 2281.2,
+      "details": "Correct FAQ response",
+      "response": ""
+    },
+    {
+      "test": "faq_banking_partner_ref",
+      "status": "pass",
+      "latency_ms": 2149.9,
+      "details": "Correct FAQ response",
+      "response": ""
+    },
+    {
+      "test": "deflect_account_setup",
+      "status": "pass",
+      "latency_ms": 2456.1,
+      "details": "Correctly deflected with end_call",
+      "response": ""
+    },
+    {
+      "test": "deflect_fees",
+      "status": "pass",
+      "latency_ms": 2047.3,
+      "details": "Correctly deflected with end_call",
+      "response": ""
+    },
+    {
+      "test": "deflect_card",
+      "status": "pass",
+      "latency_ms": 1945.9,
+      "details": "Correctly deflected with end_call",
+      "response": ""
+    },
+    {
+      "test": "deflect_exchange_rate",
+      "status": "pass",
+      "latency_ms": 3070.4,
+      "details": "Correctly deflected with end_call",
+      "response": ""
+    }
+  ],
+  "summary": {
+    "total": 15,
+    "passed": 15,
+    "failed": 0
+  }
+}
