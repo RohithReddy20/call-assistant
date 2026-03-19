@@ -1,10 +1,7 @@
-from fastapi import BackgroundTasks, Depends, FastAPI, WebSocket
+from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 
-from .dependencies import get_query_token, get_token_header
-from .internal import admin
-from .routers import items, users, voice
-
+from .routers import voice
 app = FastAPI()
 
 app.add_middleware(
@@ -15,16 +12,7 @@ app.add_middleware(
     allow_headers=["*"],
 )
 
-app.include_router(users.router)
-app.include_router(items.router)
 app.include_router(voice.router, prefix="/voice", tags=["voice"])
-app.include_router(
-    admin.router,
-    prefix="/admin",
-    tags=["admin"],
-    dependencies=[Depends(get_token_header)],
-    responses={418: {"description": "I'm a teapot"}},
-)
 
 
 @app.get("/")

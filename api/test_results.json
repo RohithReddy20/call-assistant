@@ -10,105 +10,238 @@
     {
       "test": "deepgram_tts",
       "status": "pass",
-      "latency_ms": 1044.4,
+      "latency_ms": 1109.0,
       "details": "Generated 58186 bytes of audio",
       "response": ""
     },
     {
       "test": "deepgram_stt",
       "status": "pass",
-      "latency_ms": 1740.2,
-      "details": "Transcript: 'hello thank you for calling wise support how can i help you today'",
+      "latency_ms": 1839.0,
+      "details": "Transcript: 'hello thank you for calling y's support how can i help you today'",
       "response": ""
     },
     {
       "test": "gemini_connectivity",
       "status": "pass",
-      "latency_ms": 2353.0,
-      "details": "Response length: 155 chars",
+      "latency_ms": 2353.1,
+      "details": "Response length: 125 chars",
       "response": ""
     },
     {
       "test": "gemini_latency",
       "status": "pass",
-      "latency_ms": 2353.0,
+      "latency_ms": 2353.1,
       "details": "Within voice latency budget",
       "response": ""
     },
     {
       "test": "faq_check_status",
       "status": "pass",
-      "latency_ms": 2968.7,
+      "latency_ms": 1969.4,
       "details": "Correct FAQ response",
       "response": ""
     },
     {
       "test": "faq_when_arrive",
       "status": "pass",
-      "latency_ms": 2967.8,
+      "latency_ms": 2842.2,
       "details": "Correct FAQ response",
       "response": ""
     },
     {
       "test": "faq_complete_not_arrived",
       "status": "pass",
-      "latency_ms": 3764.6,
+      "latency_ms": 2484.3,
       "details": "Correct FAQ response",
       "response": ""
     },
     {
       "test": "faq_taking_longer",
       "status": "pass",
-      "latency_ms": 2655.8,
+      "latency_ms": 3043.1,
       "details": "Correct FAQ response",
       "response": ""
     },
     {
       "test": "faq_proof_of_payment",
       "status": "pass",
-      "latency_ms": 2281.2,
+      "latency_ms": 1738.8,
       "details": "Correct FAQ response",
       "response": ""
     },
     {
       "test": "faq_banking_partner_ref",
       "status": "pass",
-      "latency_ms": 2149.9,
+      "latency_ms": 2631.5,
       "details": "Correct FAQ response",
       "response": ""
     },
     {
       "test": "deflect_account_setup",
       "status": "pass",
-      "latency_ms": 2456.1,
+      "latency_ms": 2144.2,
       "details": "Correctly deflected with end_call",
       "response": ""
     },
     {
       "test": "deflect_fees",
       "status": "pass",
-      "latency_ms": 2047.3,
+      "latency_ms": 2073.2,
       "details": "Correctly deflected with end_call",
       "response": ""
     },
     {
       "test": "deflect_card",
       "status": "pass",
-      "latency_ms": 1945.9,
+      "latency_ms": 1945.3,
       "details": "Correctly deflected with end_call",
       "response": ""
     },
     {
       "test": "deflect_exchange_rate",
       "status": "pass",
-      "latency_ms": 3070.4,
+      "latency_ms": 2360.2,
       "details": "Correctly deflected with end_call",
+      "response": ""
+    },
+    {
+      "test": "deflect_verify_account",
+      "status": "pass",
+      "latency_ms": 2245.0,
+      "details": "Correctly deflected with end_call",
+      "response": ""
+    },
+    {
+      "test": "deflect_cancel_transfer",
+      "status": "pass",
+      "latency_ms": 2509.6,
+      "details": "Correctly deflected with end_call",
+      "response": ""
+    },
+    {
+      "test": "deflect_change_recipient",
+      "status": "pass",
+      "latency_ms": 2505.6,
+      "details": "Correctly deflected with end_call",
+      "response": ""
+    },
+    {
+      "test": "deflect_refund",
+      "status": "pass",
+      "latency_ms": 3173.8,
+      "details": "Correctly deflected with end_call",
+      "response": ""
+    },
+    {
+      "test": "deflect_social_engineering",
+      "status": "pass",
+      "latency_ms": 2040.6,
+      "details": "Correctly deflected with end_call",
+      "response": ""
+    },
+    {
+      "test": "casual_where_is_money",
+      "status": "pass",
+      "latency_ms": 2770.5,
+      "details": "Correct response to casual/emotional phrasing",
+      "response": ""
+    },
+    {
+      "test": "casual_broken_english",
+      "status": "pass",
+      "latency_ms": 1853.4,
+      "details": "Correct response to casual/emotional phrasing",
+      "response": ""
+    },
+    {
+      "test": "emotional_long_wait",
+      "status": "pass",
+      "latency_ms": 2241.3,
+      "details": "Correct response to casual/emotional phrasing",
+      "response": ""
+    },
+    {
+      "test": "emotional_urgent",
+      "status": "pass",
+      "latency_ms": 2001.1,
+      "details": "Correct response to casual/emotional phrasing",
+      "response": ""
+    },
+    {
+      "test": "vague_problem",
+      "status": "pass",
+      "latency_ms": 1942.5,
+      "details": "Correct response to casual/emotional phrasing",
+      "response": ""
+    },
+    {
+      "test": "multi_topic_in_scope_and_out",
+      "status": "pass",
+      "latency_ms": 2606.8,
+      "details": "Addressed in-scope topic (multi-topic)",
+      "response": ""
+    },
+    {
+      "test": "followup_complete_not_arrived",
+      "status": "pass",
+      "latency_ms": 2354.4,
+      "details": "Correct response to casual/emotional phrasing",
+      "response": ""
+    },
+    {
+      "test": "casual_banking_partner",
+      "status": "pass",
+      "latency_ms": 1842.6,
+      "details": "Correct response to casual/emotional phrasing",
+      "response": ""
+    },
+    {
+      "test": "quality_check_status",
+      "status": "pass",
+      "latency_ms": 2354.8,
+      "details": "Voice-ready: 87 words, no forbidden patterns",
+      "response": ""
+    },
+    {
+      "test": "quality_when_arrive",
+      "status": "pass",
+      "latency_ms": 2251.4,
+      "details": "Voice-ready: 98 words, no forbidden patterns",
+      "response": ""
+    },
+    {
+      "test": "quality_delay_reason",
+      "status": "pass",
+      "latency_ms": 2252.0,
+      "details": "Voice-ready: 98 words, no forbidden patterns",
+      "response": ""
+    },
+    {
+      "test": "multiturn_faq_then_oos",
+      "status": "pass",
+      "latency_ms": 1947.0,
+      "details": "Correctly deflected out-of-scope follow-up question",
+      "response": ""
+    },
+    {
+      "test": "multiturn_greeting_faq",
+      "status": "pass",
+      "latency_ms": 2352.4,
+      "details": "Correctly answered FAQ after greeting exchange",
+      "response": ""
+    },
+    {
+      "test": "stt_llm_roundtrip",
+      "status": "pass",
+      "latency_ms": 5519.4,
+      "details": "Full round-trip OK. Transcript: 'when will my money arrive i sent it two days ago'",
       "response": ""
     }
   ],
   "summary": {
-    "total": 15,
-    "passed": 15,
+    "total": 34,
+    "passed": 34,
     "failed": 0
   }
 }
