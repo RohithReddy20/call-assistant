@@ -55,6 +55,12 @@ export default function Home() {
             AI-powered phone agent that handles &quot;Where is my money?&quot; inquiries from
             Wise&apos;s FAQ. Out-of-scope questions are deflected to a human agent.
           </p>
+          <a
+            href="/simulate"
+            className="mt-4 inline-flex items-center gap-2 px-5 py-2.5 bg-emerald-600 hover:bg-emerald-700 text-white font-medium rounded-full transition-colors text-sm"
+          >
+            🎙 Try in Browser
+          </a>
         </div>
 
         {/* Architecture */}
