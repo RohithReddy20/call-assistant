@@ -4,8 +4,10 @@
   "private": true,
   "scripts": {
     "dev": "concurrently --names \"api,app\" --prefix-colors \"blue,green\" \"npm run dev:api\" \"npm run dev:app\"",
-    "dev:api": "cd api && fastapi dev app/main.py",
+    "dev:api": "uv --directory api run fastapi dev app/main.py",
     "dev:app": "npm --prefix app run dev",
+    "install": "npm run install:api && npm run install:app",
+    "install:api": "uv --directory api sync",
     "install:app": "npm --prefix app install"
   },
   "devDependencies": {
